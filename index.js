@@ -36,6 +36,7 @@ app.use(cors());
 app.use('/flight', authenticate, require('./routes/flight'));
 app.use('/hotel', authenticate, require('./routes/hotel'));
 app.use('/cancelbooking', authenticate, require('./routes/sendCancellationEmail'));
+app.use('/sendmail', authenticate, require('./routes/sendMail'));
 
 const otpStore = new Map();
 
